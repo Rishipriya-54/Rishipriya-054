@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'am a student <br>I'am currently learning python and html<br>I'am learning to develop websites.
+I'am a student <br>I'am currently learning python and html<br>I want to become an AI Engineer.
 
 
 ## 🌐 Socials:
